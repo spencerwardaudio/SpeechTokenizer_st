@@ -1,0 +1,4 @@
+**/*.wav
+samples/
+**/__pycache__/
+**/*.pyc
